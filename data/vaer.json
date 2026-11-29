@@ -133,43 +133,44 @@
 },
 {
 "dato": "2026-11-29",
-"tmin": -1,
-"tmax": 0,
-"nedbor": 2.7,
+"tmin": -2,
+"tmax": -1,
+"nedbor": 5.0,
 "vind": 4,
-"symbol": "cloudy",
+"symbol": "lightsnow",
 "glatt": true,
-"oppdatert": "2026-11-28T22:28+00:00"
+"oppdatert": "2026-11-29T13:13+00:00",
+"sno_cm": 0
 },
 {
 "dato": "2026-11-30",
-"tmin": 0,
-"tmax": 6,
-"nedbor": 0.5,
+"tmin": -1,
+"tmax": 5,
+"nedbor": 1.4,
 "vind": 6,
 "symbol": "fog",
 "glatt": true,
-"oppdatert": "2026-11-28T22:28+00:00"
+"oppdatert": "2026-11-29T13:13+00:00"
 },
 {
 "dato": "2026-12-01",
-"tmin": 6,
+"tmin": 5,
 "tmax": 7,
-"nedbor": 6.4,
-"vind": 6,
-"symbol": "cloudy",
+"nedbor": 9.8,
+"vind": 7,
+"symbol": "lightrain",
 "glatt": false,
-"oppdatert": "2026-11-28T22:28+00:00"
+"oppdatert": "2026-11-29T13:13+00:00"
 },
 {
 "dato": "2026-12-02",
-"tmin": 4,
-"tmax": 6,
-"nedbor": 7.2,
+"tmin": 3,
+"tmax": 7,
+"nedbor": 6.5,
 "vind": 5,
-"symbol": "rain",
+"symbol": "cloudy",
 "glatt": false,
-"oppdatert": "2026-11-28T22:28+00:00"
+"oppdatert": "2026-11-29T13:13+00:00"
 },
 {
 "dato": "2026-12-03",
@@ -179,7 +180,7 @@
 "vind": 3,
 "symbol": "clearsky_day",
 "glatt": true,
-"oppdatert": "2026-11-28T22:28+00:00"
+"oppdatert": "2026-11-29T13:13+00:00"
 },
 {
 "dato": "2026-12-04",
@@ -189,7 +190,7 @@
 "vind": 2,
 "symbol": "partlycloudy_day",
 "glatt": false,
-"oppdatert": "2026-11-28T22:28+00:00"
+"oppdatert": "2026-11-29T13:13+00:00"
 },
 {
 "dato": "2026-12-05",
@@ -199,26 +200,26 @@
 "vind": 1,
 "symbol": "cloudy",
 "glatt": false,
-"oppdatert": "2026-11-28T22:28+00:00"
+"oppdatert": "2026-11-29T13:13+00:00"
 },
 {
 "dato": "2026-12-06",
 "tmin": -1,
-"tmax": 1,
+"tmax": 2,
 "nedbor": 0.0,
 "vind": 2,
-"symbol": "cloudy",
+"symbol": "clearsky_day",
 "glatt": false,
-"oppdatert": "2026-11-28T22:28+00:00"
+"oppdatert": "2026-11-29T13:13+00:00"
 },
 {
 "dato": "2026-12-07",
-"tmin": -2,
+"tmin": -1,
 "tmax": 0,
 "nedbor": 0.0,
 "vind": 2,
-"symbol": "fair_day",
+"symbol": "partlycloudy_day",
 "glatt": false,
-"oppdatert": "2026-11-28T22:28+00:00"
+"oppdatert": "2026-11-29T13:13+00:00"
 }
 ]
