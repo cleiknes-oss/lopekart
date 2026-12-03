@@ -166,82 +166,93 @@
 },
 {
 "dato": "2026-12-03",
-"tmin": 0,
+"tmin": 2,
 "tmax": 3,
 "nedbor": 0.0,
-"vind": 3,
-"symbol": "partlycloudy_day",
+"vind": 2,
+"symbol": "",
 "glatt": false,
-"oppdatert": "2026-12-02T13:47+00:00"
+"oppdatert": "2026-12-03T18:01+00:00",
+"sno_cm": 0
 },
 {
 "dato": "2026-12-04",
 "tmin": -1,
-"tmax": 3,
-"nedbor": 0.0,
-"vind": 2,
-"symbol": "fair_night",
-"glatt": false,
-"oppdatert": "2026-12-02T13:47+00:00"
-},
-{
-"dato": "2026-12-05",
-"tmin": 0,
-"tmax": 1,
-"nedbor": 0.0,
-"vind": 3,
-"symbol": "cloudy",
-"glatt": false,
-"oppdatert": "2026-12-02T13:47+00:00"
-},
-{
-"dato": "2026-12-06",
-"tmin": 0,
-"tmax": 1,
+"tmax": 4,
 "nedbor": 0.0,
 "vind": 2,
 "symbol": "clearsky_day",
 "glatt": false,
-"oppdatert": "2026-12-02T13:47+00:00"
+"oppdatert": "2026-12-03T18:01+00:00"
+},
+{
+"dato": "2026-12-05",
+"tmin": -1,
+"tmax": 6,
+"nedbor": 0.4,
+"vind": 5,
+"symbol": "fog",
+"glatt": false,
+"oppdatert": "2026-12-03T18:01+00:00"
+},
+{
+"dato": "2026-12-06",
+"tmin": 0,
+"tmax": 5,
+"nedbor": 0.0,
+"vind": 4,
+"symbol": "clearsky_day",
+"glatt": false,
+"oppdatert": "2026-12-03T18:01+00:00"
 },
 {
 "dato": "2026-12-07",
-"tmin": -2,
-"tmax": 0,
+"tmin": -1,
+"tmax": 2,
 "nedbor": 0.0,
-"vind": 2,
-"symbol": "cloudy",
+"vind": 3,
+"symbol": "partlycloudy_day",
 "glatt": false,
-"oppdatert": "2026-12-02T13:47+00:00"
+"oppdatert": "2026-12-03T18:01+00:00"
 },
 {
 "dato": "2026-12-08",
-"tmin": -2,
-"tmax": 0,
+"tmin": 0,
+"tmax": 2,
 "nedbor": 0.0,
-"vind": 2,
-"symbol": "cloudy",
+"vind": 3,
+"symbol": "partlycloudy_day",
 "glatt": false,
-"oppdatert": "2026-12-02T13:47+00:00"
+"oppdatert": "2026-12-03T18:01+00:00"
 },
 {
 "dato": "2026-12-09",
-"tmin": -1,
+"tmin": -3,
 "tmax": 0,
 "nedbor": 0.0,
 "vind": 2,
-"symbol": "cloudy",
+"symbol": "clearsky_day",
 "glatt": false,
-"oppdatert": "2026-12-02T13:47+00:00"
+"oppdatert": "2026-12-03T18:01+00:00"
 },
 {
 "dato": "2026-12-10",
-"tmin": -1,
-"tmax": 0,
+"tmin": -4,
+"tmax": -2,
 "nedbor": 0.0,
 "vind": 2,
 "symbol": "cloudy",
 "glatt": false,
-"oppdatert": "2026-12-02T13:47+00:00"
+"oppdatert": "2026-12-03T18:01+00:00"
+},
+{
+"dato": "2026-12-11",
+"tmin": -5,
+"tmax": -1,
+"nedbor": 0.0,
+"vind": 2,
+"symbol": "partlycloudy_day",
+"glatt": false,
+"oppdatert": "2026-12-03T18:01+00:00"
 }
 ]
