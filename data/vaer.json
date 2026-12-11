@@ -232,82 +232,93 @@
 },
 {
 "dato": "2026-12-11",
-"tmin": -7,
-"tmax": -2,
+"tmin": -4,
+"tmax": -4,
 "nedbor": 0.0,
-"vind": 5,
-"symbol": "clearsky_night",
+"vind": 2,
+"symbol": "",
 "glatt": false,
-"oppdatert": "2026-12-10T19:30+00:00"
+"oppdatert": "2026-12-11T20:42+00:00",
+"sno_cm": 2
 },
 {
 "dato": "2026-12-12",
 "tmin": -8,
-"tmax": -6,
+"tmax": -5,
 "nedbor": 0.0,
-"vind": 3,
-"symbol": "clearsky_day",
+"vind": 2,
+"symbol": "clearsky_night",
 "glatt": false,
-"oppdatert": "2026-12-10T19:30+00:00"
+"oppdatert": "2026-12-11T20:42+00:00"
 },
 {
 "dato": "2026-12-13",
-"tmin": -8,
-"tmax": -6,
+"tmin": -9,
+"tmax": -7,
 "nedbor": 0.0,
-"vind": 3,
-"symbol": "cloudy",
+"vind": 2,
+"symbol": "clearsky_day",
 "glatt": false,
-"oppdatert": "2026-12-10T19:30+00:00"
+"oppdatert": "2026-12-11T20:42+00:00"
 },
 {
 "dato": "2026-12-14",
-"tmin": -7,
+"tmin": -8,
 "tmax": -6,
-"nedbor": 0.0,
-"vind": 3,
-"symbol": "partlycloudy_day",
+"nedbor": 3.8,
+"vind": 2,
+"symbol": "cloudy",
 "glatt": false,
-"oppdatert": "2026-12-10T19:30+00:00"
+"oppdatert": "2026-12-11T20:42+00:00"
 },
 {
 "dato": "2026-12-15",
-"tmin": -5,
-"tmax": -1,
-"nedbor": 3.2,
-"vind": 3,
-"symbol": "cloudy",
-"glatt": true,
-"oppdatert": "2026-12-10T19:30+00:00"
-},
-{
-"dato": "2026-12-16",
-"tmin": -1,
-"tmax": 1,
-"nedbor": 3.3,
-"vind": 3,
-"symbol": "lightsleet",
-"glatt": true,
-"oppdatert": "2026-12-10T19:30+00:00"
-},
-{
-"dato": "2026-12-17",
-"tmin": -2,
+"tmin": -4,
 "tmax": 0,
 "nedbor": 0.0,
 "vind": 2,
 "symbol": "cloudy",
 "glatt": true,
-"oppdatert": "2026-12-10T19:30+00:00"
+"oppdatert": "2026-12-11T20:42+00:00"
+},
+{
+"dato": "2026-12-16",
+"tmin": 1,
+"tmax": 2,
+"nedbor": 3.5,
+"vind": 4,
+"symbol": "cloudy",
+"glatt": true,
+"oppdatert": "2026-12-11T20:42+00:00"
+},
+{
+"dato": "2026-12-17",
+"tmin": 1,
+"tmax": 2,
+"nedbor": 0.0,
+"vind": 4,
+"symbol": "partlycloudy_day",
+"glatt": true,
+"oppdatert": "2026-12-11T20:42+00:00"
 },
 {
 "dato": "2026-12-18",
-"tmin": -2,
+"tmin": -1,
 "tmax": 0,
-"nedbor": 8.3,
+"nedbor": 3.6,
 "vind": 3,
-"symbol": "snow",
+"symbol": "lightsnowshowers_day",
 "glatt": true,
-"oppdatert": "2026-12-10T19:30+00:00"
+"oppdatert": "2026-12-11T20:42+00:00"
+},
+{
+"dato": "2026-12-19",
+"tmin": 2,
+"tmax": 2,
+"nedbor": 6.3,
+"vind": 4,
+"symbol": "sleet",
+"glatt": false,
+"oppdatert": "2026-12-11T20:42+00:00"
 }
 ]
