@@ -1,16 +1,5 @@
 [
 {
-"dato": "2026-11-23",
-"tmin": -4,
-"tmax": -1,
-"nedbor": 0.0,
-"vind": 5,
-"symbol": "partlycloudy_night",
-"glatt": false,
-"oppdatert": "2026-11-23T14:25+00:00",
-"sno_cm": 0
-},
-{
 "dato": "2026-11-24",
 "tmin": -6,
 "tmax": -4,
@@ -279,30 +268,31 @@
 "tmin": 2,
 "tmax": 3,
 "nedbor": 0.0,
-"vind": 2,
+"vind": 1,
 "symbol": "fog",
 "glatt": false,
-"oppdatert": "2026-12-23T21:14+00:00"
+"oppdatert": "2026-12-24T11:21+00:00",
+"sno_cm": 0
 },
 {
 "dato": "2026-12-25",
 "tmin": 2,
 "tmax": 5,
-"nedbor": 0.4,
-"vind": 2,
-"symbol": "fog",
+"nedbor": 2.5,
+"vind": 3,
+"symbol": "lightrain",
 "glatt": false,
-"oppdatert": "2026-12-23T21:14+00:00"
+"oppdatert": "2026-12-24T11:21+00:00"
 },
 {
 "dato": "2026-12-26",
-"tmin": 3,
+"tmin": 4,
 "tmax": 7,
-"nedbor": 3.9,
-"vind": 5,
-"symbol": "lightrain",
+"nedbor": 3.4,
+"vind": 6,
+"symbol": "fog",
 "glatt": false,
-"oppdatert": "2026-12-23T21:14+00:00"
+"oppdatert": "2026-12-24T11:21+00:00"
 },
 {
 "dato": "2026-12-27",
@@ -312,7 +302,7 @@
 "vind": 5,
 "symbol": "cloudy",
 "glatt": false,
-"oppdatert": "2026-12-23T21:14+00:00"
+"oppdatert": "2026-12-24T11:21+00:00"
 },
 {
 "dato": "2026-12-28",
@@ -322,17 +312,17 @@
 "vind": 5,
 "symbol": "partlycloudy_day",
 "glatt": false,
-"oppdatert": "2026-12-23T21:14+00:00"
+"oppdatert": "2026-12-24T11:21+00:00"
 },
 {
 "dato": "2026-12-29",
 "tmin": 2,
 "tmax": 3,
 "nedbor": 0.0,
-"vind": 4,
-"symbol": "fair_day",
+"vind": 5,
+"symbol": "partlycloudy_day",
 "glatt": false,
-"oppdatert": "2026-12-23T21:14+00:00"
+"oppdatert": "2026-12-24T11:21+00:00"
 },
 {
 "dato": "2026-12-30",
@@ -342,16 +332,26 @@
 "vind": 4,
 "symbol": "partlycloudy_day",
 "glatt": false,
-"oppdatert": "2026-12-23T21:14+00:00"
+"oppdatert": "2026-12-24T11:21+00:00"
 },
 {
 "dato": "2026-12-31",
 "tmin": -2,
 "tmax": -1,
 "nedbor": 0.0,
-"vind": 1,
+"vind": 2,
 "symbol": "cloudy",
 "glatt": false,
-"oppdatert": "2026-12-23T21:14+00:00"
+"oppdatert": "2026-12-24T11:21+00:00"
+},
+{
+"dato": "2027-01-01",
+"tmin": -3,
+"tmax": -2,
+"nedbor": 0.0,
+"vind": 2,
+"symbol": "cloudy",
+"glatt": false,
+"oppdatert": "2026-12-24T11:21+00:00"
 }
 ]
