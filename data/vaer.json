@@ -276,84 +276,84 @@
 },
 {
 "dato": "2026-12-31",
-"tmin": 0,
+"tmin": 1,
 "tmax": 1,
-"nedbor": 1.9,
-"vind": 4,
-"symbol": "fog",
+"nedbor": 1.0,
+"vind": 3,
+"symbol": "",
 "glatt": true,
-"oppdatert": "2026-12-31T12:08+00:00",
+"oppdatert": "2026-12-31T21:49+00:00",
 "sno_cm": 2
 },
 {
 "dato": "2027-01-01",
-"tmin": -1,
-"tmax": 0,
-"nedbor": 2.0,
+"tmin": 0,
+"tmax": 1,
+"nedbor": 4.9,
 "vind": 3,
 "symbol": "cloudy",
 "glatt": true,
-"oppdatert": "2026-12-31T12:08+00:00"
+"oppdatert": "2026-12-31T21:49+00:00"
 },
 {
 "dato": "2027-01-02",
-"tmin": -2,
-"tmax": -1,
+"tmin": -1,
+"tmax": 0,
 "nedbor": 0.0,
-"vind": 3,
+"vind": 2,
 "symbol": "cloudy",
 "glatt": true,
-"oppdatert": "2026-12-31T12:08+00:00"
+"oppdatert": "2026-12-31T21:49+00:00"
 },
 {
 "dato": "2027-01-03",
-"tmin": -4,
+"tmin": -5,
 "tmax": -2,
 "nedbor": 0.0,
 "vind": 2,
 "symbol": "cloudy",
 "glatt": false,
-"oppdatert": "2026-12-31T12:08+00:00"
+"oppdatert": "2026-12-31T21:49+00:00"
 },
 {
 "dato": "2027-01-04",
-"tmin": -6,
-"tmax": -5,
+"tmin": -7,
+"tmax": -6,
 "nedbor": 0.0,
 "vind": 1,
 "symbol": "cloudy",
 "glatt": false,
-"oppdatert": "2026-12-31T12:08+00:00"
+"oppdatert": "2026-12-31T21:49+00:00"
 },
 {
 "dato": "2027-01-05",
 "tmin": -6,
-"tmax": -3,
+"tmax": -1,
 "nedbor": 0.0,
-"vind": 2,
+"vind": 4,
 "symbol": "cloudy",
 "glatt": false,
-"oppdatert": "2026-12-31T12:08+00:00"
+"oppdatert": "2026-12-31T21:49+00:00"
 },
 {
 "dato": "2027-01-06",
-"tmin": -3,
-"tmax": -1,
-"nedbor": 6.9,
+"tmin": -1,
+"tmax": 0,
+"nedbor": 7.9,
 "vind": 4,
-"symbol": "snow",
+"symbol": "cloudy",
 "glatt": true,
-"oppdatert": "2026-12-31T12:08+00:00"
+"oppdatert": "2026-12-31T21:49+00:00"
 },
 {
 "dato": "2027-01-07",
-"tmin": -2,
+"tmin": -1,
 "tmax": 0,
-"nedbor": 4.5,
+"nedbor": 0.0,
 "vind": 3,
-"symbol": "lightsnow",
+"symbol": "cloudy",
 "glatt": true,
-"oppdatert": "2026-12-31T12:08+00:00"
+"oppdatert": "2026-12-31T21:49+00:00"
 },
 {
 "dato": "2027-01-08",
@@ -362,7 +362,7 @@
 "nedbor": 0.0,
 "vind": 2,
 "symbol": "cloudy",
-"glatt": true,
-"oppdatert": "2026-12-31T12:08+00:00"
+"glatt": false,
+"oppdatert": "2026-12-31T21:49+00:00"
 }
 ]
